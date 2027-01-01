@@ -221,3 +221,5 @@ Place expert-reviewed, correctly labelled Tamil Nadu crop images in class folder
 
 ### Multilingual RAG and optional LoRA fine-tuning
 The RAG embedding model is now `intfloat/multilingual-e5-small`; rebuild the FAISS index using `python rag/build_index.py` after installing the AI requirements. For optional LoRA fine-tuning, install `requirements-training.txt`, prepare a reviewed JSONL dataset as described in `docs/AI_MODEL_STRATEGY.md`, and run `python model_training/train_lora.py`. Set `KM_LLM_MODE=local_lora` and `KM_LORA_PATH` only after the adapter has been trained and evaluated.
+#   S m a r t - A g r i c u l t u r e - P l a t f o r m - w i t h - A I - P o w e r e d - F a r m e r - A s s i s t a n c e  
+ 
